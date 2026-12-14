@@ -11,8 +11,6 @@ Aplikasi ini adalah kalkulator mini berbasis Java Swing yang dapat melakukan pen
 
 ![Tampilan aplikasi](Screenshot/tampilan.png)
 
-> Simpan screenshot aplikasi di folder `Screenshot/` dengan nama `tampilan.png`. Tambahkan screenshot lain (misalnya dialog konfirmasi keluar atau pesan error) jika diperlukan.
-
 ## Struktur Repositori
 
 ```
