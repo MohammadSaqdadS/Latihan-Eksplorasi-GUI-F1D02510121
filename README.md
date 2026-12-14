@@ -9,7 +9,7 @@ Aplikasi ini adalah kalkulator mini berbasis Java Swing yang dapat melakukan pen
 
 ## Screenshot
 
-![Tampilan aplikasi](Screenshot/tampilan.png)
+![Tampilan aplikasi](screenshot/tampilan.png)
 
 ## Struktur Repositori
 
