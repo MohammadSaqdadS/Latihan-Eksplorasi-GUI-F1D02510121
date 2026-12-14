@@ -9,28 +9,11 @@ Aplikasi ini adalah kalkulator mini berbasis Java Swing yang dapat melakukan pen
 
 ## Screenshot
 
-![Tampilan aplikasi](screenshot/tampilan.png)
-
-> Simpan screenshot aplikasi di folder `screenshot/` dengan nama `tampilan.png`. Tambahkan screenshot lain (misalnya dialog konfirmasi keluar atau pesan error) jika diperlukan.
+![Tampilan Program](screenshot/tampilan.png)
 
 ## Struktur Repositori
 
-```
-.
-├── LatihanGUI.java
-├── README.md
-└── screenshot/
-    └── tampilan.png
-```
-
 ## Cara Menjalankan
-
-Pastikan JDK sudah terpasang, lalu jalankan:
-
-```
-javac LatihanGUI.java
-java LatihanGUI
-```
 
 ## 5 Komponen Utama GUI yang Digunakan
 
