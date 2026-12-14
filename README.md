@@ -17,7 +17,7 @@ Aplikasi ini adalah kalkulator mini berbasis Java Swing yang dapat melakukan pen
 .
 ├── LatihanGUI.java
 ├── README.md
-└── Screenshot/
+└── screenshot/
     └── tampilan.png
 ```
 
