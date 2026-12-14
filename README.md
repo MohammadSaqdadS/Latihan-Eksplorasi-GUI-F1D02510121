@@ -15,7 +15,7 @@ Aplikasi ini adalah kalkulator mini berbasis Java Swing yang dapat melakukan pen
 
 ## Cara Menjalankan
 
-## 5 Komponen Utama GUI yang Digunakan
+## Komponen Utama GUI yang Digunakan
 
 ### 1. Top-level Container Class
 
